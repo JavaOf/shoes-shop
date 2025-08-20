@@ -1,0 +1,21 @@
+@mixin base-btn($background: #4A69E2, $color: #FFFFFF, $padding: 15px 32px)
+    font-family: "Rubik", sans-serif
+    font-weight: 500
+    font-style: Medium
+    font-size: 14px
+    leading-trim: NONE
+    line-height: 100%
+    letter-spacing: 0.25px
+    text-transform: uppercase
+    background-color: $background
+    color: $color
+    border-radius: 8px
+    padding: $padding
+    border: none
+    transition: all 0.3s
+    &:disabled
+        background-color: #D2D1D3
+        color: #8F8C91
+    &:hover
+        background-color: $color
+        color: $background
