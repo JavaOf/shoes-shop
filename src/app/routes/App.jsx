@@ -1,11 +1,13 @@
-import { Banner } from "../../widgets/homeSections";
+import { Header } from "../../entities";
+import { Home } from "../../pages";
 
 
 const App = () => {
 
   return (
-    <main className="container">
-      <Banner/>
+    <main className="container content">
+      <Header/>
+      <Home/>
     </main>
   )
 }

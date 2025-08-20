@@ -1,0 +1,58 @@
+@import  '../../app/sass/_variables'
+
+.header
+    background-color: $white
+    padding: 32px 38.5px
+    border-radius: 24px
+    display: flex
+    justify-content: space-between
+    align-items: center
+    margin-bottom: 24px
+    &__wrapper
+        display: flex
+        height: 100%
+        width: 33.333%
+        &:nth-child(2)
+            justify-content: center
+        &:last-child
+            justify-content: flex-end
+        &:last-child
+            gap: 40px
+            align-items: center
+        ul
+            display: flex
+            align-items: center
+            height: 100%
+            gap: 40px
+            li
+                list-style: none
+                font-family: "Rubik", sans-serif
+                font-weight: 600
+                font-style: SemiBold
+                font-size: 16px
+                leading-trim: NONE
+                line-height: 100%
+                letter-spacing: 0%
+                color: $dark-gray
+        &-logo
+            width: 128px
+            height: 32px
+        &-icon
+            width: 24px
+            height: 24px
+        &-bag
+            display: flex
+            justify-content: center
+            align-items: center
+            background-color: $yellow
+            font-family: "Open Sans", sans-serif
+            font-weight: 600
+            font-style: SemiBold
+            font-size: 16px
+            width: 32px
+            height: 32px
+            leading-trim: NONE
+            line-height: 100%
+            color: $dark-gray
+            letter-spacing: 0%
+            border-radius: 32px
